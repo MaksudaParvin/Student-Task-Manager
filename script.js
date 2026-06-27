@@ -1,7 +1,4 @@
-// ============================
 // Date & Time
-// ============================
-
 function updateDateTime() {
 
     const now = new Date();
@@ -25,10 +22,7 @@ function updateDateTime() {
 updateDateTime();
 setInterval(updateDateTime, 1000);
 
-
-// ============================
 // DOM Elements
-// ============================
 
 const addTaskBtn = document.getElementById("addTaskBtn");
 const taskList = document.getElementById("taskList");
@@ -40,9 +34,7 @@ const pendingBtn = document.getElementById("pendingBtn");
 const emptyMessage = document.getElementById("emptyMessage");
 
 
-// ============================
 // Add Task
-// ============================
 
 addTaskBtn.addEventListener("click", function () {
 
@@ -84,11 +76,7 @@ addTaskBtn.addEventListener("click", function () {
     checkEmptyTask();
     updateCounter();
 
-
-
-    // ============================
     // Complete Button
-    // ============================
 
     const completeBtn = task.querySelector(".complete-btn");
     const status = task.querySelector(".status");
@@ -106,11 +94,7 @@ addTaskBtn.addEventListener("click", function () {
 
     });
 
-
-
-    // ============================
     // Delete Button
-    // ============================
 
     const deleteBtn = task.querySelector(".delete-btn");
 
@@ -125,11 +109,7 @@ addTaskBtn.addEventListener("click", function () {
 
 });
 
-
-
-// ============================
 // Filter Buttons
-// ============================
 
 // All
 
@@ -145,8 +125,6 @@ allBtn.addEventListener("click", function () {
 
 });
 
-
-
 // Completed
 
 completedBtn.addEventListener("click", function () {
@@ -158,18 +136,12 @@ completedBtn.addEventListener("click", function () {
         const status = task.querySelector(".status").innerText;
 
         if (status === "Completed") {
-
             task.style.display = "block";
-
         }
         else {
-
             task.style.display = "none";
-
         }
-
     });
-
 });
 
 
@@ -185,25 +157,16 @@ pendingBtn.addEventListener("click", function () {
         const status = task.querySelector(".status").innerText;
 
         if (status === "Pending") {
-
             task.style.display = "block";
-
         }
         else {
-
             task.style.display = "none";
-
         }
-
     });
 
 });
 
-
-
-// ============================
 // Counter
-// ============================
 
 function updateCounter() {
 
@@ -218,32 +181,18 @@ function updateCounter() {
 
 }
 
-
-
-// ============================
 // Empty Message
-// ============================
 
 function checkEmptyTask() {
-
     if (taskList.children.length === 0) {
-
         emptyMessage.style.display = "block";
-
     }
     else {
-
         emptyMessage.style.display = "none";
-
     }
-
 }
 
-
-
-// ============================
 // Initial Call
-// ============================
 
 checkEmptyTask();
 updateCounter();
