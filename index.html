@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1 class="large-text">Student Task Manager</h1>
+        <h3 class="small-text">Manage Your Daily Study Tasks Easily</h3>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Section -->
+        <section class="date-time">
+            <div class="datetime-card">
+                <h4>Today's Date & Time : </h4>
+                <p id="current-date"></p>
+                <p id="current-time"></p>
+            </div>
+        </section>
+
+        <section>
+            <div class="task-form">
+
+                <h3>Add New Task</h3>
+                
+                <div class="full-form">
+                    <div class="form-element">
+                        <h5 class="task-name">Task Name : </h5>
+                            <input
+                                type="text"
+                                id="taskTitle"
+                                placeholder="Enter Task Name">
+                    </div>
+
+                    <div class="form-element">
+                        <h5 class="subject">Subject : </h5>
+                        <input
+                            type="text"
+                            id="taskSubject"
+                            placeholder="Enter Subject">
+                    </div>
+
+                    <div class="form-element">
+                        <h5 class="priority">Priority : </h5>
+                        <select id="taskPriority">
+                            <option value="">Select Priority</option>
+                            <option>High</option>
+                            <option>Medium</option>
+                            <option>Low</option>
+                        </select>
+                    </div>
+                    <button class="add-task-button" id="addTaskBtn">Add Task</button>
+                </div>
+
+            </div>
+
+            <section class="task-section">
+                
+                <h3>Task List</h3>
+
+                <div class="filter-buttons">
+
+                    <button id="allBtn">All</button>
+
+                    <button id="completedBtn"> Completed </button>
+
+                    <button id="pendingBtn"> Pending </button>
+
+                </div>
+
+                <p class="empty-message" id="emptyMessage">📋 No tasks added yet. Add your first task!</p>
+
+                <div id="taskList"></div>
+
+                <div class="task-counter">
+
+                    <div class="counter-card">
+                        <h4>Total task: 
+                            <span id="totalTask">0</span>
+                        </h4>
+                    </div>
+
+                    <div class="counter-card">
+                        <h4>Completed : 
+                            <span id="completedTask">0</span>
+                        </h4>
+                    </div>
+
+                    <div class="counter-card">
+                        <h4>Pending : 
+                            <span id="pendingTask">0 </span>
+                        </h4>
+                    </div>
+
+                </div>
+
+            </section>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 Maksuda Parvin. All rights reserved.</p>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
